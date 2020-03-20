@@ -1,0 +1,1 @@
+This is the wiki for the antithesis *client*. Any information that is useful to the service as a whole or to the amusewiki side of things should instead go in [the antithesis wiki](https://github.com/bibliotechie/antithesis/wiki), even if they also affect the client. That is, this wiki is just for information that's *only* useful for developing the client here.
